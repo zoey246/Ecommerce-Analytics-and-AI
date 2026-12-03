@@ -21,7 +21,7 @@
 
 ## 📸 成果展示
 ### Tableau 全景看板
-![Tableau Dashboard](<Global 成果展示/E-Commerce 经营与用户体验全景看板.png>)
+![Tableau Dashboard](<成果展示/E-Commerce 经营与用户体验全景看板.png>)
 
 ### AI 智能问数平台
 ![AI 界面1](成果展示/app截图界面1.png)
