@@ -20,4 +20,10 @@
 - **洞察 Agent**：读取图表数据，自动生成专业的商业归因与落地建议（见截图）。
 
 ## 📸 成果展示
-*(在这里插入你的 Tableau 截图和 AI 洞察截图)*
+### Tableau 全景看板
+![Tableau Dashboard](Global E-Commerce 经营与用户体验全景看板.png)
+
+### AI 智能问数平台
+![AI 界面1](app截图界面1.png)
+![AI 界面2](app截图界面2.png)
+![AI 界面3](app截图界面3.png)
