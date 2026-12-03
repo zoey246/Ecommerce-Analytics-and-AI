@@ -1,0 +1,11 @@
+# 忽略所有的 csv 和 xlsx
+*.csv
+*.xlsx
+
+# 但是！放行我们切分好的 sample_data.csv
+!sample_data.csv
+
+# 其他忽略
+.streamlit/secrets.toml
+__pycache__/
+.ipynb_checkpoints/
